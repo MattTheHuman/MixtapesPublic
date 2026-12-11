@@ -4,7 +4,7 @@ All public-facing release notes are listed here. Each version links to a detaile
 
 | Version | Date | Highlights |
 |---------|------|------------|
-| [2.18.0](2.18.0/) | December 2026 | Theme suggestions + upvotes, admin conversion with featured users, metadata sharing reliability fixes, Angular 22 migration |
+| [3.0.0](3.0.0/) | January 2027 | Theme suggestions, richer track metadata, submission eligibility rules, homepage artwork carousel, and listing polish |
 | [2.17.1](2.17.1/) | December 2026 | Magic links reusable until expiry, About-page changelog lazy loading/concertina behavior |
 | [2.17.0](2.17.0/) | November 2026 | Spotify playlist automation, release-gated creation, playlist recovery checks, and security hardening updates |
 | [2.16.0](2.16.0/) | November 2026 | Groundwork for new mixtape formats, anonymous/description visibility controls, admin styling refresh |

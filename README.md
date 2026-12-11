@@ -2,7 +2,7 @@
 
 [Mixtapes](https://mixtapes.site) is a collaborative music curation app that lets communities create and share themed mixtapes with friends, colleagues, and family. Each community gets their own instance at `yourname.mixtapes.site`.
 
-> **Latest release: v2.18.0** - Added community theme suggestions with voting and admin conversion to mixtapes, plus sharing metadata reliability fixes and platform upgrades. See [releases/2.18.0](releases/2.18.0) for details.
+> **Latest release: v3.0.0** - Added community theme suggestions, richer Spotify track details, configurable submission eligibility, a live-mixtape artwork carousel, and extensive listing polish. See [releases/3.0.0](releases/3.0.0) for details.
 
 This repository is the public face of the project. The application source code is developed privately, but this repo exists to:
 
