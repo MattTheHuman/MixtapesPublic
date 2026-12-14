@@ -4,6 +4,7 @@ All public-facing release notes are listed here. Each version links to a detaile
 
 | Version | Date | Highlights |
 |---------|------|------------|
+| [3.0.1](3.0.1/) | December 2026 | Security and reliability hardening, stricter API access rules, and stability improvements |
 | [3.0.0](3.0.0/) | January 2027 | Theme suggestions, richer track metadata, submission eligibility rules, responsive multi-mixtape homepage gallery, and listing polish |
 | [2.17.1](2.17.1/) | December 2026 | Magic links reusable until expiry, About-page changelog lazy loading/concertina behavior |
 | [2.17.0](2.17.0/) | November 2026 | Spotify playlist automation, release-gated creation, playlist recovery checks, and security hardening updates |
