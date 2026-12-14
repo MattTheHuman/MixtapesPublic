@@ -1,6 +1,6 @@
 # v3.0.0 - Theme Suggestions & Richer Track Discovery
 
-**Released: January 2027**
+**Released: December 2026**
 
 ## What's new
 
